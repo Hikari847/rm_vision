@@ -1,0 +1,8 @@
+# 忽略 Python 缓存文件
+__pycache__/
+*.pyc
+
+# 忽略基础练习生成的图片
+/results/test.jpg
+/results/test2.jpg
+/results/test2(1).jpg
