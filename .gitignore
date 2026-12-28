@@ -6,3 +6,5 @@ __pycache__/
 /results/test.jpg
 /results/test2.jpg
 /results/test2(1).jpg
+# Bevy camera captures
+/results/bevy_*.png
