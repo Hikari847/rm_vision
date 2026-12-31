@@ -8,3 +8,6 @@ __pycache__/
 /results/test2(1).jpg
 # Bevy camera captures
 /results/bevy_*.png
+
+# Local experiment results
+/results/
